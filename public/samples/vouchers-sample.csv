@@ -1,0 +1,3 @@
+voucher_code,package_id,price,status,recipient_phone,expiry_date,purchased_date,customer_phone,reference_number,payment_method,payment_reference,resent_count,batch_id
+VC-SAMPLE-001,1,15.00,active,0240000000,2026-06-26,2026-05-26,0241111111,REF-SAMPLE-001,mobile money,PAY-SAMPLE-001,0,BATCH-001
+VC-SAMPLE-002,2,25.00,draft,0240000001,2026-07-01,2026-05-26,0241111112,REF-SAMPLE-002,card,PAY-SAMPLE-002,1,BATCH-001

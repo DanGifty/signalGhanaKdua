@@ -1,0 +1,16 @@
+/* Fix select2 dropdown width */
+    .select2-container--open .select2-dropdown {
+        width: 100% !important;
+    }
+    /* Fix form field and select2 heights */
+    #tdsEditModal .select2-container--default .select2-selection--single {
+        height: 38px;
+        display: flex;
+        align-items: center;
+    }
+    #tdsEditModal .select2-container--default .select2-selection--single .select2-selection__rendered {
+        line-height: normal;
+    }
+    #tdsEditModal .select2-container--default .select2-selection--single .select2-selection__arrow {
+        height: 36px;
+    }

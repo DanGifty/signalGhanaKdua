@@ -1,0 +1,226 @@
+   /* DataTable Column Filter Styling */
+       .filter-row th {
+           padding: 8px 4px !important;
+           background-color: #f8f9fa;
+           border-bottom: 1px solid #dee2e6;
+       }
+       .filter-input {
+           width: 100% !important;
+           padding: 4px 8px !important;
+           font-size: 12px !important;
+           border: 1px solid #ced4da !important;
+           border-radius: 4px !important;
+           background-color: #fff !important;
+       }
+       .filter-input:focus {
+           border-color: #86b7fe !important;
+           outline: 0 !important;
+           box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25) !important;
+       }
+
+       
+/* Consistent width for Status column and its filter input */
+.status-column, 
+td.status-column {
+    min-width: 120px !important;
+    max-width: 120px !important;
+    width: 120px !important;
+    text-align: center !important;
+    vertical-align: middle !important;
+}
+.status-filter {
+    min-width: 110px !important;
+    max-width: 110px !important;
+    width: 110px !important;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+       /* Mobile responsive view fixes */
+       @media (max-width: 768px) {
+           .filter-input {
+               min-width: 70px !important;
+               font-size: 11px !important;
+               padding: 3px 6px !important;
+           }
+           /* Improve filter row spacing on mobile */
+           .filter-row th {
+               padding: 6px 2px !important;
+           }
+           /* Fix responsive details alignment */
+           .dtr-details {
+               width: 100% !important;
+           }
+           .dtr-details li {
+               text-align: left !important;
+               padding: 8px 0 !important;
+               border-bottom: 1px solid #eee;
+           }
+           .dtr-details .dtr-title {
+               font-weight: bold !important;
+               display: inline-block !important;
+               width: 40% !important;
+               text-align: left !important;
+               vertical-align: top !important;
+           }
+           .dtr-details .dtr-data {
+               display: inline-block !important;
+               width: 58% !important;
+               text-align: left !important;
+               word-wrap: break-word !important;
+               vertical-align: top !important;
+           }
+           /* Fix the + icon details display */
+           .dtr-details ul {
+               list-style: none !important;
+               padding: 0 !important;
+               margin: 0 !important;
+           }
+           .dtr-details ul li {
+               display: block !important;
+               clear: both !important;
+               margin-bottom: 5px !important;
+           }
+       }
+       /* Tablet responsive adjustments */
+       @media (max-width: 992px) and (min-width: 769px) {
+           .filter-input {
+               min-width: 80px !important;
+               font-size: 11px !important;
+           }
+           .filter-row th {
+               padding: 6px 3px !important;
+           }
+       }
+       /* Desktop view - ensure all filters are visible */
+       @media (min-width: 993px) {
+           .filter-row th {
+               display: table-cell !important;
+           }
+           .filter-input {
+               min-width: 100px !important;
+           }
+       }
+       @media (min-width: 600px) and (max-width: 1368px) {
+           #entry-table th,
+           #entry-table td {
+               font-size: 14px;
+           }
+           .filter-input {
+               min-width: 80px; /* Adjusted for tablet screens */
+           }
+           .table-responsive {
+               overflow-x: auto; /* Ensure horizontal scroll on tablets */
+           }
+       }
+/* DataTable Column Filter Styling */
+.filter-row th {
+    padding: 8px 4px !important;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.filter-input {
+    width: 100% !important;
+    padding: 4px 8px !important;
+    font-size: 12px !important;
+    border: 1px solid #ced4da !important;
+    border-radius: 4px !important;
+    background-color: #fff !important;
+}
+
+.filter-input:focus {
+    border-color: #86b7fe !important;
+    outline: 0 !important;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25) !important;
+}
+
+/* Mobile responsive view fixes */
+@media (max-width: 768px) {
+    .filter-input {
+        min-width: 70px !important;
+        font-size: 11px !important;
+        padding: 3px 6px !important;
+    }
+    
+    /* Improve filter row spacing on mobile */
+    .filter-row th {
+        padding: 6px 2px !important;
+    }
+    
+    /* Fix responsive details alignment */
+    .dtr-details {
+        width: 100% !important;
+    }
+    
+    .dtr-details li {
+        text-align: left !important;
+        padding: 8px 0 !important;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .dtr-details .dtr-title {
+        font-weight: bold !important;
+        display: inline-block !important;
+        width: 40% !important;
+        text-align: left !important;
+        vertical-align: top !important;
+    }
+    
+    .dtr-details .dtr-data {
+        display: inline-block !important;
+        width: 58% !important;
+        text-align: left !important;
+        word-wrap: break-word !important;
+        vertical-align: top !important;
+    }
+    
+    /* Fix the + icon details display */
+    .dtr-details ul {
+        list-style: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    
+    .dtr-details ul li {
+        display: block !important;
+        clear: both !important;
+        margin-bottom: 5px !important;
+    }
+}
+
+/* Tablet responsive adjustments */
+@media (max-width: 992px) and (min-width: 769px) {
+    .filter-input {
+        min-width: 80px !important;
+        font-size: 11px !important;
+    }
+    
+    .filter-row th {
+        padding: 6px 3px !important;
+    }
+}
+
+/* Desktop view - ensure all filters are visible */
+@media (min-width: 993px) {
+    .filter-row th {
+        display: table-cell !important;
+    }
+    
+    .filter-input {
+        min-width: 100px !important;
+    }
+}
+@media (min-width: 600px) and (max-width: 1368px) {
+        #entry-table th,
+        #entry-table td {
+            font-size: 14px;
+        }
+        .filter-input {
+            min-width: 80px; /* Adjusted for tablet screens */
+        }
+        .table-responsive {
+            overflow-x: auto; /* Ensure horizontal scroll on tablets */
+        }
+    }
