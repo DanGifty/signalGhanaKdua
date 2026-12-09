@@ -17,6 +17,6 @@ jobs:
       - name: Deploy to cPanel via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
         with:
-          server: ftp.signalghana.com
+          server: 154.161.117.25
           username: signal_ghana@signalghana.com
           password: Lovecee2020@
